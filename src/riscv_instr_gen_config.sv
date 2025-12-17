@@ -346,7 +346,7 @@ class riscv_instr_gen_config extends uvm_object;
     } else {
      // Setting MODE = Vectored may impose an additional alignmentconstraint on BASE,
      // requiring up to 4×XLEN-byte alignment
-     soft tvec_alignment == 128;
+     soft tvec_alignment == $clog2(128);
     }
   }
 
